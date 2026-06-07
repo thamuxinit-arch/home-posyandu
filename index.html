@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+    background: transparent;
+  }
+  
+  /* GRID: 2 kolom untuk HP, lebih banyak untuk desktop */
+  .org-container {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)) !important;
+    gap: 16px !important;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto !important;
+    padding: 16px !important;
+  }
+  
+  .kader-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+    border: 1px solid #e0f0e0;
+    transition: transform 0.2s;
+  }
+  
+  .kader-card:hover {
+    transform: translateY(-4px);
+  }
+  
+  .kader-photo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    background: #2c7a4d;
+  }
+  
+  .kader-info {
+    padding: 12px;
+  }
+  
+  .kader-name {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #1a5a38;
+    margin-bottom: 4px;
+  }
+  
+  .kader-role {
+    font-size: 0.7rem;
+    color: #666;
+    margin-bottom: 6px;
+  }
+  
+  .kader-contact {
+    font-size: 0.65rem;
+    color: #2c7a4d;
+    word-break: break-word;
+  }
+  
+  @media (min-width: 768px) {
+    .org-container {
+      max-width: 800px;
+      gap: 20px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="org-container">
+  
+  <div class="kader-card">
+    <img class="kader-photo" src="https://picsum.photos/id/64/300/300" alt="Ketua">
+    <div class="kader-info">
+      <div class="kader-name">Ibu Sri Mulyani</div>
+      <div class="kader-role">Ketua Posyandu</div>
+      <div class="kader-contact">📞 0812-3456-7890</div>
+    </div>
+  </div>
+  
+  <div class="kader-card">
+    <img class="kader-photo" src="https://picsum.photos/id/65/300/300" alt="Sekretaris">
+    <div class="kader-info">
+      <div class="kader-name">Ibu Dewi Sartika</div>
+      <div class="kader-role">Sekretaris</div>
+      <div class="kader-contact">📞 0812-3456-7891</div>
+    </div>
+  </div>
+  
+  <div class="kader-card">
+    <img class="kader-photo" src="https://picsum.photos/id/66/300/300" alt="Bendahara">
+    <div class="kader-info">
+      <div class="kader-name">Ibu Ratna Sari</div>
+      <div class="kader-role">Bendahara</div>
+      <div class="kader-contact">📞 0812-3456-7892</div>
+    </div>
+  </div>
+  
+  <div class="kader-card">
+    <img class="kader-photo" src="https://picsum.photos/id/20/300/300" alt="Bidan">
+    <div class="kader-info">
+      <div class="kader-name">Bidan Linda</div>
+      <div class="kader-role">Tenaga Kesehatan</div>
+      <div class="kader-contact">📞 0812-3456-7893</div>
+    </div>
+  </div>
+  
+</div>
+</body>
+</html>
